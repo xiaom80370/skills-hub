@@ -23,7 +23,7 @@ skills/<name>/
 ---
 name: write-weekly-report
 description: 当用户要求写周报、汇总本周工作时使用。说明做什么 + 何时触发。
-status: draft         # draft | stable | deprecated
+status: draft         # draft | stable
 updated: 2026-12-17   # YYYY-MM-DD
 ---
 
@@ -67,7 +67,7 @@ updated: 2026-12-17   # YYYY-MM-DD
 2026-12-17 | add | write-weekly-report | 初次创建
 ```
 
-动作取值：`add` / `update` / `rename` / `archive` / `restore`。
+动作取值：`add` / `update` / `rename` / `archive` / `restore`。一次批量改动可每个 skill 一行。
 
 ## 6. _meta/FEEDBACK.md
 

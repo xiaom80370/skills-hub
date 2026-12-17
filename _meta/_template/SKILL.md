@@ -7,7 +7,7 @@ updated: YYYY-MM-DD
 
 # 标题（可读名称）
 
-> 新建流程：复制整个 `_template/` 到 `skills/<name>/`，替换本文件中的占位内容，删掉本引用块和用不到的章节与空目录。
+> 新建：复制本文件到 `skills/<name>/SKILL.md`，替换占位内容，删掉本引用块和用不到的章节。需要长文档或脚本时再建 `references/`、`scripts/`。
 
 ## 适用场景
 
@@ -24,8 +24,7 @@ updated: YYYY-MM-DD
 1. 第一步（祈使句，具体可执行）
 2. 第二步
 3. 第三步
-4. 需要长文档或模板时，读取 `references/xxx.md`
-5. 需要脚本时，运行 `scripts/xxx`
+4. （可选）需要长文档时读取 `references/xxx.md`；需要脚本时运行 `scripts/xxx`
 
 ## 输出格式
 

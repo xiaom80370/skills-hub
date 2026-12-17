@@ -1,4 +1,5 @@
 日期 | 动作 | skill 名 | 说明
+2026-12-17 | update | - | AGENTS.md 增加远程读取地址（raw.githubusercontent），供网页端/手机端 AI 读取
 2026-12-17 | update | - | 更新 AGENTS.md：增加多设备同步规则（使用前可 ff-only 拉取，改库前先 git pull，冲突先问用户，维护改动后统一 commit 并 push）
 2026-12-17 | update | - | 更新 AGENTS.md：在收录与更新流程中强化公开库隐私审查（发现敏感信息先暂停确认），并将常规 git commit/push 划归自动执行
 2026-12-17 | update | - | 精简 AGENTS.md（合并收录/更新流程，加权限表，使用时只读）；模板只保留 SKILL.md；去掉 deprecated 状态

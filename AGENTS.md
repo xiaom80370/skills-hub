@@ -2,6 +2,7 @@
 
 这是用户的个人 skill 库（即本文件所在目录），不绑定任何 agent，全是 Markdown。用户会换不同 agent 做任务，skill 用来固定做法、规则和格式。
 本文件是**规则**；`CONVENTIONS.md` 是**格式**，写或改 skill 前必读。
+远程读取（网页端/手机端无本地文件时）：文中相对路径都拼在 `https://raw.githubusercontent.com/xiaom80370/skills-hub/master/` 后面，例如 `.../master/INDEX.md`。
 
 ## 1. 结构
 

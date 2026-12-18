@@ -1,4 +1,8 @@
 日期 | 动作 | skill 名 | 说明
+2026-12-18 | update | research-video-references | 步骤 8、输出格式与自检补充「交接摘要」，供下游 story-development-segmentation 直接承接
+2026-12-18 | update | video-prompt-design | 补充确认视频模型、单镜增加「镜头时长」（改为 9 项）及末尾新增「可直接粘贴的提示词」小节
+2026-12-18 | update | story-development-segmentation | 补充目标总时长与模型单次生成上限确认，改为按模型上限分段并新增总时长核对与汇总
+2026-12-18 | update | trend-research | 补充默认时间窗（近 30 天/重点近 7 天）、具体信息源与搜索原则及输出数量锚点
 2026-12-18 | update | research-video-references | 在「适用场景」补充与 trend-research 及下游故事/提示词 skill 的双向边界说明
 2026-12-18 | add | trend-research | 新增热点研究与趋势发现 skill，明确与 research-video-references 的触发边界，按标准格式精简并补全 frontmatter 与自检清单
 2026-12-18 | add | video-prompt-design | 新增 AI 视频生成提示词设计 skill，按标准格式精简并补全 frontmatter 与自检清单

@@ -1,4 +1,5 @@
 日期 | 动作 | skill 名 | 说明
+2026-12-18 | add | video-prompt-design | 新增 AI 视频生成提示词设计 skill，按标准格式精简并补全 frontmatter 与自检清单
 2026-12-18 | add | story-development-segmentation | 新增故事创作与视频分段 skill，按标准格式精简并补全 frontmatter 与自检清单
 2026-12-17 | update | - | AGENTS.md 增加远程读取地址（raw.githubusercontent），供网页端/手机端 AI 读取
 2026-12-17 | update | - | 更新 AGENTS.md：增加多设备同步规则（使用前可 ff-only 拉取，改库前先 git pull，冲突先问用户，维护改动后统一 commit 并 push）

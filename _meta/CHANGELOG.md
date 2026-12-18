@@ -1,4 +1,5 @@
 日期 | 动作 | skill 名 | 说明
+2026-12-18 | update | research-video-references | 在「适用场景」补充与 trend-research 及下游故事/提示词 skill 的双向边界说明
 2026-12-18 | add | trend-research | 新增热点研究与趋势发现 skill，明确与 research-video-references 的触发边界，按标准格式精简并补全 frontmatter 与自检清单
 2026-12-18 | add | video-prompt-design | 新增 AI 视频生成提示词设计 skill，按标准格式精简并补全 frontmatter 与自检清单
 2026-12-18 | add | story-development-segmentation | 新增故事创作与视频分段 skill，按标准格式精简并补全 frontmatter 与自检清单

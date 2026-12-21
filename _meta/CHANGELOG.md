@@ -1,4 +1,6 @@
 日期 | 动作 | skill 名 | 说明
+2026-12-21 | update | learning-coach | 补充与下游 learning-review 的双向衔接说明
+2026-12-21 | add | learning-review | 新增学习复盘与效果评估 skill，按全库统一格式精简并明确与 learning-coach 的单次/阶段边界、合并输出与交接模板、补充阶段前轻问体感
 2026-12-21 | update | learning-coach | 在「适用场景」补充与上游 learning-preparation 的双向衔接说明
 2026-12-21 | add | learning-preparation | 新增学习兴趣探索与准备前置 skill，统一标准 6 节格式、收紧触发条件、补充单点直通与第一步切入点交接字段
 2026-12-21 | add | learning-coach | 吸收 _inbox 教学套件精华，面向成年人自主学习与线下实操重构为个人学习与实践教练（含 teaching-methods 与 mastery-and-checks 两份参考卡），并补齐动态路由、安全边界、证据来源与具体范围限制

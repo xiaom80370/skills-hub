@@ -1,4 +1,8 @@
 日期 | 动作 | skill 名 | 说明
+2026-12-21 | update | learning-preparation | 补充制定路径前按需调用 learning-experience-memory 检索历史踩坑的衔接说明
+2026-12-21 | update | learning-coach | 补充开讲/排错前按需调用 learning-experience-memory 检索旧卡点与有效方法的衔接说明
+2026-12-21 | update | learning-review | 补齐 6 处边界与证据细缝（零材料拦停、阶段/长期区分、用户自述采信与冲突处理、局部微调边界）并衔接 learning-experience-memory
+2026-12-21 | add | learning-experience-memory | 新增学习经验记忆与复用 skill，按全库统一格式精简（1 句话快筛、精简条目模板、私有路径红线与检索闭环）
 2026-12-21 | update | learning-coach | 补充与下游 learning-review 的双向衔接说明
 2026-12-21 | add | learning-review | 新增学习复盘与效果评估 skill，按全库统一格式精简并明确与 learning-coach 的单次/阶段边界、合并输出与交接模板、补充阶段前轻问体感
 2026-12-21 | update | learning-coach | 在「适用场景」补充与上游 learning-preparation 的双向衔接说明

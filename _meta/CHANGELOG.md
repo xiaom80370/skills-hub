@@ -1,4 +1,6 @@
 日期 | 动作 | skill 名 | 说明
+2026-12-21 | update | learning-coach | 在「适用场景」补充与上游 learning-preparation 的双向衔接说明
+2026-12-21 | add | learning-preparation | 新增学习兴趣探索与准备前置 skill，统一标准 6 节格式、收紧触发条件、补充单点直通与第一步切入点交接字段
 2026-12-21 | add | learning-coach | 吸收 _inbox 教学套件精华，面向成年人自主学习与线下实操重构为个人学习与实践教练（含 teaching-methods 与 mastery-and-checks 两份参考卡），并补齐动态路由、安全边界、证据来源与具体范围限制
 2026-12-18 | update | trend-research | 重校准核心定位与篇幅重心：以研究具体原始作品、对比创作者演绎和输出创作启发为主体（占 70%–80%），压缩信息源核验占比避免输出沦为热点新闻或来源排查记录
 2026-12-18 | update | research-video-references | 步骤 8、输出格式与自检补充「交接摘要」，供下游 story-development-segmentation 直接承接

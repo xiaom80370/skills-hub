@@ -1,4 +1,8 @@
 日期 | 动作 | skill 名 | 说明
+2026-12-21 | update | learning-experience-memory | 对齐四件套统一契约：明确双入口（写入复盘结论 / 检索请求）、标准「历史经验摘要」与「经验更新回执」及控制权交回规则
+2026-12-21 | update | learning-review | 对齐四件套统一契约：补齐入口校验、3 条退出硬门槛、标准「复盘与调整结论」及 4 条明确流转分支
+2026-12-21 | update | learning-coach | 对齐四件套统一契约：新增入口校验、6 句核心理念、四拍微单元（多模态融入讲透）、每轮进度锚点、2 轮防死磕、4 条流转分支与中断必交「本轮学习记录」
+2026-12-21 | update | learning-preparation | 对齐四件套统一契约：明确 4 项必填放行标准（答偏/未知须换问法追问至拿齐）、3 条退出硬门禁、标准「学习任务单」与主动移交 learning-coach
 2026-12-21 | update | learning-coach | 新增「多模态教学与素材使用」环节及 teaching-methods 中的 5 类教学情形媒介对照表
 2026-12-21 | update | learning-preparation | 补充制定路径前按需调用 learning-experience-memory 检索历史踩坑的衔接说明
 2026-12-21 | update | learning-coach | 补充开讲/排错前按需调用 learning-experience-memory 检索旧卡点与有效方法的衔接说明

@@ -1,4 +1,5 @@
 日期 | 动作 | skill 名 | 说明
+2026-12-21 | update | learning-coach | 新增「多模态教学与素材使用」环节及 teaching-methods 中的 5 类教学情形媒介对照表
 2026-12-21 | update | learning-preparation | 补充制定路径前按需调用 learning-experience-memory 检索历史踩坑的衔接说明
 2026-12-21 | update | learning-coach | 补充开讲/排错前按需调用 learning-experience-memory 检索旧卡点与有效方法的衔接说明
 2026-12-21 | update | learning-review | 补齐 6 处边界与证据细缝（零材料拦停、阶段/长期区分、用户自述采信与冲突处理、局部微调边界）并衔接 learning-experience-memory

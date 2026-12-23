@@ -1,4 +1,5 @@
 日期 | 动作 | skill 名 | 说明
+2026-12-23 | update | - | 为视频创作 3 个 skill 及 INDEX.md 统一加上前置触发定位标签（未明确做什么 / 已明确要做什么 / 方向已定正式制作）防止选混
 2026-12-23 | update | - | AGENTS.md 与视频 skill 补充防乱翻本机磁盘红线（只读用户明确提供的目录/文件，禁止扫全盘）
 2026-12-23 | update | research-video-references | 保留用户本地修订（精选 6-9 个等），更新下游交接指向 video-story-to-prompts 并补充防扫盘规则
 2026-12-23 | archive | video-prompt-design | 已合并入 video-story-to-prompts，原文件归档至 _meta/_archive/

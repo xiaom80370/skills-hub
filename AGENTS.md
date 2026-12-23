@@ -24,8 +24,9 @@ _meta/
 1. 联网且本地工作区干净时，可先 `git pull --ff-only` 同步其他设备的最新 skill（拉取失败则直接读本地）。读 `INDEX.md` 选 skill；没命中再扫描 `skills/*/SKILL.md` 的 frontmatter。INDEX 没写不代表不存在。
 2. 读命中的 `SKILL.md` 并按步骤执行；`references/`、`scripts/` 仅在 SKILL.md 要求时使用。
 3. 冲突处理：用户当前明确的要求优先于 skill 默认规则；多个 skill 冲突且影响执行时问用户；缺少所需工具或权限时如实说明，不得假装执行。
-4. 不强行套用不适用的 skill。任务有复用价值时，结束后可问用户是否沉淀成新 skill。
-5. 只是使用 skill 时**不修改库**。发现 skill 有问题或 INDEX 漏登记，告诉用户，并按 `CONVENTIONS.md` 格式给出反馈条目（能写入时记入 `_meta/FEEDBACK.md`）。
+4. 禁止乱翻本机磁盘：使用任何 skill 时，**只读取用户明确提供的文件或目录，严禁自行扫描本机 C/D/E 等全盘或无关目录查找图片、资料或文档**；缺资料直接一句话问用户。
+5. 不强行套用不适用的 skill。任务有复用价值时，结束后可问用户是否沉淀成新 skill。
+6. 只是使用 skill 时**不修改库**。发现 skill 有问题或 INDEX 漏登记，告诉用户，并按 `CONVENTIONS.md` 格式给出反馈条目（能写入时记入 `_meta/FEEDBACK.md`）。
 
 ## 3. 收录与更新（用户要求时才做）
 

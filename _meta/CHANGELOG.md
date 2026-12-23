@@ -1,4 +1,9 @@
 日期 | 动作 | skill 名 | 说明
+2026-12-23 | update | - | AGENTS.md 与视频 skill 补充防乱翻本机磁盘红线（只读用户明确提供的目录/文件，禁止扫全盘）
+2026-12-23 | update | research-video-references | 保留用户本地修订（精选 6-9 个等），更新下游交接指向 video-story-to-prompts 并补充防扫盘规则
+2026-12-23 | archive | video-prompt-design | 已合并入 video-story-to-prompts，原文件归档至 _meta/_archive/
+2026-12-23 | archive | story-development-segmentation | 已合并入 video-story-to-prompts，原文件归档至 _meta/_archive/
+2026-12-23 | add | video-story-to-prompts | 合并故事分段与视频提示词为三阶段制作流（故事标参考图→轻量分段与少数关键参考图→逐段保留 5 节完整视频提示词，默认单段上限 30 秒）
 2026-12-21 | update | learning-preparation | 补充「内严外松」沟通原则并柔化交棒过渡口吻，保留 4 项必填与门禁骨架同时消除审讯压迫感
 2026-12-21 | update | learning-coach | 柔化进度锚点去掉机器标签，将“禁用夸奖”改为“先大方真诚夸奖+再指出具体好在哪”，补充内严外松的温暖教练氛围
 2026-12-21 | update | learning-experience-memory | 对齐四件套统一契约：明确双入口（写入复盘结论 / 检索请求）、标准「历史经验摘要」与「经验更新回执」及控制权交回规则
